@@ -1,0 +1,70 @@
+{
+  "editores": [
+    {
+      "_id": "ed_sudamericana",
+      "nombre": "Editorial Sudamericana",
+      "pais": "Argentina",
+      "fundacion": 1939
+    },
+    {
+      "_id": "ed_secker",
+      "nombre": "Secker & Warburg",
+      "pais": "Reino Unido",
+      "fundacion": 1935
+    },
+    {
+      "_id": "ed_ballantine",
+      "nombre": "Ballantine Books",
+      "pais": "EE.UU.",
+      "fundacion": 1952
+    },
+    {
+      "_id": "ed_chilton",
+      "nombre": "Chilton Books",
+      "pais": "EE.UU.",
+      "fundacion": 1955
+    }
+  ],
+  "libros": [
+    {
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "anio": 1967,
+      "categorias": ["novela", "realismo mágico"],
+      "generos": ["novela", "realismo mágico"],
+      "stock": 4,
+      "disponible": true,
+      "editor_id": "ed_sudamericana"
+    },
+    {
+      "titulo": "1984",
+      "autor": "George Orwell",
+      "anio": 1949,
+      "categorias": ["distopía", "ciencia ficción"],
+      "generos": ["distopía", "ciencia ficción", "política"],
+      "stock": 5,
+      "disponible": true,
+      "editor_id": "ed_secker"
+    },
+    {
+      "titulo": "Fahrenheit 451",
+      "autor": "Ray Bradbury",
+      "anio": 1953,
+      "categorias": ["ciencia ficción", "distopía"],
+      "generos": ["ciencia ficción", "distopía"],
+      "stock": 3,
+      "disponible": true,
+      "editor_id": "ed_ballantine"
+    },
+    {
+      "titulo": "Dune",
+      "autor": "Frank Herbert",
+      "anio": 1965,
+      "categorias": ["ciencia ficción"],
+      "generos": ["ciencia ficción", "política", "religión"],
+      "stock": 2,
+      "disponible": true,
+      "editor_id": "ed_chilton"
+    }
+  ]
+}
